@@ -22,6 +22,6 @@ Run it with:
 It needs no input, no network and no third-party packages, and always
 produces the same output.
 
-[![make.fun](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e?utm_source=badge)
-[![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e/Buruhcrypto777/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e/rank.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e?utm_source=badge)
-[![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e/Buruhcrypto777/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e/reward.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e?utm_source=badge)
+[![make.fun badge](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e.svg)](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e.svg)
+[![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e/Buruhcrypto777/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e/rank.svg)](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e/Buruhcrypto777/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e/rank.svg)
+[![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e/Buruhcrypto777/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e/reward.svg)](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e/Buruhcrypto777/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e/reward.svg)
